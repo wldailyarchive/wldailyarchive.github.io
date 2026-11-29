@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-11-29",
+    "path": "PDFs/2026/11/activitysheet-2026-11-29.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "WOODLOCH’S WHEEL OF FORTUNE",
+        "BEAN BAG TOSS CONTESTS",
+        "CONNECT-4 BASKETBALL CONTESTS",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "JEWELRY MAKING",
+        "VERY MERRY XMAS TRIVIA CONTEST"
+      ],
+      "Afternoon Activities": [
+        "BOOMERS BINGO",
+        "“BY THE NUMBERS” TRIVIA",
+        "SKEE-BALL SOCCER CONTEST",
+        "VIPER GO CARTS ARE OPEN!"
+      ],
+      "Late Afternoon Activities": [
+        "BOCCE BOARD CONTEST",
+        "JACKPOT BINGO GAMES",
+        "BOOMERS SOCCER CONTESTS",
+        "BUMPER CARS ARE OPEN!",
+        "NORTH LODGE HAPPY HOUR",
+        "“CHANNEL SURFINGI” TRIVIA CONTEST!"
+      ],
+      "Evening Activities": [
+        "THE AMAZING JUGGLING OF “ROB SMITH”",
+        "INDOOR POOL & SPLASH ZONE",
+        "INDOOR FOREST PLAYGROUND",
+        "THANK YOU FOR SPENDING THANKSGIVING WITH US! WE HOPE YOU ALL HAVE A WONDERFUL HOLIDAY SEASON!"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Treasure Hunts",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course"
+      ],
+      "Recreational Add-Ons": [
+        "Batting Cages",
+        "Game Rooms",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-11-28",
     "path": "PDFs/2026/11/activitysheet-2026-11-28.pdf",
     "available": true,
