@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-01",
+    "path": "PDFs/2026/12/activitysheet-2026-12-01.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "GENERATION GAP TRIVIA",
+        "BULLSEYE BOCCE CONTEST",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "FAMILY FEUD",
+        "BOCCER CONTEST"
+      ],
+      "Afternoon Activities": [
+        "TIC TAC THROW CONTEST",
+        "JACKPOT BINGO GAMES",
+        "BOOMERS FUN WITH CLAY",
+        "VIPER GO CARTS ARE OPEN!",
+        "ARCHERY RANGE OPEN!"
+      ],
+      "Late Afternoon Activities": [
+        "TRAPSHOOT CONTEST",
+        "THAT’S ENTERTAINMENT TRIVIA CONTEST HOLIDAY EDITION!",
+        "ZOMBIE BOWLING CONTEST",
+        "BOOMER’S BEAN BAG TOSS",
+        "NORTH LODGE HAPPY HOUR",
+        "“VERY MERRY CHRISTMAS” TRIVIA CONTEST WITH NICKY ROMA!"
+      ],
+      "Evening Activities": [
+        "WOODLOCH’S TRADITIONAL HORSERACING GAMES WITH SCOOTER!",
+        "INDOOR POOL & SPLASH ZONE",
+        "INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Bean Bag Golf Course",
+        "Treasure Hunts",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-11-30",
     "path": "PDFs/2026/11/activitysheet-2026-11-30.pdf",
     "available": true,
