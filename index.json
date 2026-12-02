@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-02",
+    "path": "PDFs/2026/12/activitysheet-2026-12-02.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "WOODLOCH’S “THE SPICE IS RIGHT” COOKING DEMONSTRATION",
+        "BEAN BAG TOSS CONTEST",
+        "BOOMERS SOCCER CONTESTS",
+        "FLING BALL CONTEST",
+        "BAKERY TOURS"
+      ],
+      "Afternoon Activities": [
+        "ALL-NEW HOLIDAY BAKING WARS",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "YOU BE THE JUDGE",
+        "FAMILY BOWLING CONTEST",
+        "TRADITIONAL YULE LOG HUNT"
+      ],
+      "Late Afternoon Activities": [
+        "JACKPOT BINGO GAMES",
+        "PUTT-SKEE CONTEST",
+        "KIDS CLUB JEWELERY MAKING",
+        "BUMPER CAR COMPEX IS OPEN",
+        "NORTH LODGE HAPPY HOUR",
+        "“OLDIES BUT GOODIES” DJ SET WITH “DJ MAXIE”"
+      ],
+      "Evening Activities": [
+        "WOODLOCH’S 2026 MUSICAL REVUE SHOW - “PARTY IN THE USA!”",
+        "INDOOR POOL & SPLASH ZONE",
+        "INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "Treasure Hunts"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-01",
     "path": "PDFs/2026/12/activitysheet-2026-12-01.pdf",
     "available": true,
