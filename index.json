@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-03",
+    "path": "PDFs/2026/12/activitysheet-2026-12-03.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "NAME THAT TUNE",
+        "GOOFY PUTT-SKEE CONTEST",
+        "BOOMER’S BEAN BAG TOSS",
+        "21 BUCKETS CONTEST",
+        "HOLIDAY WHAT’S COOKING TRIVIA"
+      ],
+      "Afternoon Activities": [
+        "JACKPOT BINGO GAMES!",
+        "FLAT BOCCE CONTEST",
+        "MINUTE TO WIN IT GAMES HOLIDAY EDITION!",
+        "KIDS CLUB SCAVENGER HUNT",
+        "PAINT & SIP"
+      ],
+      "Late Afternoon Activities": [
+        "WOODLOCH GOES TO THE MOVIES TRIVIA",
+        "TARGET SOCCER CONTEST",
+        "BOUNCE BOWLING CONTEST",
+        "KIDS CLUB PAINTING",
+        "JOIN US FOR OUR FESTIVAL OF LIGHTS TOUR",
+        "VOICEMAILS ARE NOT ACCEPTED!",
+        "NORTH LODGE HAPPY HOUR",
+        "“BROADWAY - THEN & NOW” PERFORMANCE WITH SAMMY"
+      ],
+      "Evening Activities": [
+        "THE AMAZING ILLUSION ACT OF “DAVID GARRITY”",
+        "FAMILY KARAOKE PARTY WITH “DJ NAY BOOGIE”",
+        "INDOOR FOREST PLAYGROUND",
+        "INDOOR POOL & SPLASH ZONE"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Treasure Hunts",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-02",
     "path": "PDFs/2026/12/activitysheet-2026-12-02.pdf",
     "available": true,
