@@ -1,5 +1,67 @@
 [
   {
+    "date": "2026-12-08",
+    "path": "PDFs/2026/12/activitysheet-2026-12-08.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "GENERATION GAP TRIVIA",
+        "CATHOLIC MASS SERVICE",
+        "CONNECT-4 BASKETBALL CONTEST",
+        "TRAPSHOOT CONTEST",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "ZOMBIE BOWLING CONTEST",
+        "FAMILY FEUD"
+      ],
+      "Afternoon Activities": [
+        "JACKPOT BINGO GAMES",
+        "TIC TAC THROW CONTESTS",
+        "BOOMERS FUN WITH CLAY",
+        "TARGET SOCCER CONTESTS",
+        "ARCHERY RANGE OPEN!"
+      ],
+      "Late Afternoon Activities": [
+        "THAT’S ENTERTAINMENT TRIVIA CONTEST HOLIDAY EDITION!",
+        "2-BASE WIFFLEBALL CONTEST",
+        "GOOFY PUTT-SKEE CONTEST",
+        "BOOMERS SOCCER CONTEST",
+        "NORTH LODGE HAPPY HOUR",
+        "“VERY MERRY CHRISTMAS” TRIVIA CONTEST WITH NICKY ROMA!"
+      ],
+      "Evening Activities": [
+        "MARSHMALLOW ROASTING AT THE NORTH LODGE FIRE PIT!",
+        "WOODLOCH’S TRADITIONAL HORSERACING GAMES WITH SCOOTER!",
+        "INDOOR POOL & SPLASH ZONE",
+        "INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Bean Bag Golf Course",
+        "Treasure Hunts",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-07",
     "path": "PDFs/2026/12/activitysheet-2026-12-07.pdf",
     "available": true,
