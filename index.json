@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-13",
+    "path": "PDFs/2026/12/activitysheet-2026-12-13.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "HOLIDAY BAKING WARS",
+        "WHAT’S COOKING TRIVIA HOLIDAY EDITION",
+        "TRAPSHOOT CONTEST",
+        "BASEBALL DARTS CONTEST",
+        "PETTING ZOO & PONY RIDES",
+        "VERY MERRY CHRISTMAS TRIVIA CONTEST",
+        "JEWELRY MAKING"
+      ],
+      "Afternoon Activities": [
+        "“BY THE NUMBERS” TRIVIA",
+        "SKEE-BALL SOCCER CONTEST",
+        "BOOMERS BINGO",
+        "JUNIOR GO CARTS ARE OPEN!",
+        "VIPER GO CARTS ARE OPEN!"
+      ],
+      "Late Afternoon Activities": [
+        "GIGI’S COFFEE HOUSE IS OPEN!",
+        "THE COUNTRY STORE IS OPEN!",
+        "THE MAIN GIFT SHOP IS OPEN!",
+        "THE SHOOTING BARN AND PAINTBALL RANGE IS OPEN!",
+        "BUMPER CARS ARE OPEN!"
+      ],
+      "Evening Activities": [
+        "THANK YOU FOR STAYING WITH US! WE HOPE YOU ALL HAVE A WONDERFUL HOLIDAY SEASON!",
+        "INDOOR POOL & SPLASH ZONE",
+        "INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Treasure Hunts",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-12",
     "path": "PDFs/2026/12/activitysheet-2026-12-12.pdf",
     "available": true,
