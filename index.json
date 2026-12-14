@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-14",
+    "available": false
+  },
+  {
     "date": "2026-12-13",
     "path": "PDFs/2026/12/activitysheet-2026-12-13.pdf",
     "available": true,
