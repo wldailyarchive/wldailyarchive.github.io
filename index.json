@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-18",
+    "path": "PDFs/2026/12/activitysheet-2026-12-18.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "THE COUNTRY STORE IS OPEN!",
+        "THE MAIN GIFT SHOP IS OPEN!",
+        "SHOOTING BARN IS OPEN!",
+        "BUMPER CAR COMPLEX!",
+        "FLING BALL TOURNAMENT"
+      ],
+      "Afternoon Activities": [
+        "JACKPOT BINGO GAMES",
+        "WIFFLEBALL HOME RUN DERBY",
+        "BOOMER’S BEAN BAG TOSS",
+        "ARCHERY RANGE IS OPEN!",
+        "VIPER GO CARTS ARE OPEN!"
+      ],
+      "Late Afternoon Activities": [
+        "THAT’S ENTERTAINMENT TRIVIA CONTEST HOLIDAY EDITION!",
+        "KNOCKOUT BASKETBALL CONTEST",
+        "ULTIMATE BAG-O CONTEST",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "NORTH LODGE HAPPY HOUR",
+        "“GRAB THE MIC!” CONTEST"
+      ],
+      "Evening Activities": [
+        "“PATRICK AND SCOOTERS EXCELLENT HOLIDAY ADVENTURE”",
+        "WITH THE BAND “NOWHERE SLOW’!",
+        "SILENT DJ DANCE PARTY!",
+        "ROASTING MARSHMALLOWS",
+        "THE FLOOR TRIVIA",
+        "INDOOR POOL AND SPORTS COMPLEX",
+        "THE INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "Treasure Hunts"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-17",
     "available": false
   },
