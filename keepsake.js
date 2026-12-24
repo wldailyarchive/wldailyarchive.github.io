@@ -1,4 +1,4 @@
-/* WL Daily Archive — Preserve Your Stay. All PDF and personal photo processing is local. */
+/* WL Daily Archive — Save Your Stay. All PDF and personal photo processing is local. */
 (() => {
   'use strict';
   const $ = id => document.getElementById('keepsake' + id);
@@ -7,7 +7,7 @@
   const ctx = ui.Canvas.getContext('2d');
   if (!ctx || typeof ui.Dialog.showModal !== 'function') return;
   const DAY = 86400000, MAX_DAYS = 10, MAX_PHOTO_BYTES = 2500000;
-  const DEFAULT_TITLE = 'Our Woodloch Memories';
+  const DEFAULT_TITLE = 'Our Woodloch Stay';
   const dates = new Map();
   const formatDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
   const isoDate = time => new Date(time).toISOString().slice(0,10);
@@ -46,7 +46,7 @@
     if(!Number.isFinite(first)||!Number.isFinite(last)||a<earliest||b>latest||b<a)
       return {ok:false,label:'Select valid dates within the archive. Check-out cannot be before check-in.'};
     const count = Math.round((last-first)/DAY)+1;
-    if(count>MAX_DAYS) return {ok:false,label:'Select up to '+MAX_DAYS+' days per keepsake.'};
+    if(count>MAX_DAYS) return {ok:false,label:'Select up to '+MAX_DAYS+' days per PDF.'};
     const available = [], missing = [], limited = [];
     for(let time=first;time<=last;time+=DAY){
       const date = isoDate(time), item = dates.get(date);
@@ -301,20 +301,65 @@
     if(!defaultPhoto)loadDefault();
     onEdit();
   }
+  // Safari may decode HEIC natively. Other browsers use a local, lazy-loaded
+  // HEIC/HEIF decoder (heic-to v1.6.7; see heic-to-LICENSE.txt). Files never
+  // leave the device, and normal JPG/PNG/WebP selections load no extra library.
+  let heicPromise=null;
+  function loadHeicConverter(){
+    if(typeof window.HeicTo==='function')return Promise.resolve(window.HeicTo);
+    if(heicPromise)return heicPromise;
+    heicPromise=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');script.src='./heic-to.js';
+      const timer=setTimeout(()=>{script.remove();reject(new Error('HEIC converter took too long to load.'));},20000);
+      script.onload=()=>{
+        clearTimeout(timer);
+        if(typeof window.HeicTo==='function')resolve(window.HeicTo);
+        else{script.remove();reject(new Error('HEIC converter could not initialize.'));}
+      };
+      script.onerror=()=>{clearTimeout(timer);script.remove();reject(new Error('HEIC converter could not load.'));};
+      document.head.append(script);
+    }).catch(err=>{heicPromise=null;throw err;});
+    return heicPromise;
+  }
+  function convertHeic(converter,file){
+    let timer;
+    return Promise.race([
+      Promise.resolve().then(()=>converter({blob:file,type:'image/jpeg',quality:.94})),
+      new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('HEIC conversion timed out.')),45000);})
+    ]).finally(()=>clearTimeout(timer));
+  }
   ui.Photo.addEventListener('change',async()=>{
     const file=ui.Photo.files?.[0], token=++photoVersion;
     if(!file){photoPending=false;resetPhoto();return;}
-    if(file.size>MAX_PHOTO_BYTES||!(/^(image\/(jpeg|png|webp))$/i.test(file.type)||(!file.type&&/\.(jpe?g|png|webp)$/i.test(file.name)))){
+    const heic=/^image\/hei[cf](?:-sequence)?$/i.test(file.type)||/\.hei[cf]$/i.test(file.name);
+    const standard=/^image\/(jpeg|png|webp)$/i.test(file.type)||((!file.type||file.type==='application/octet-stream')&&/\.(jpe?g|png|webp)$/i.test(file.name));
+    if(file.size>MAX_PHOTO_BYTES||!(heic||standard)){
       ui.Photo.value='';personalPhoto=null;photoPending=false;ui.ResetPhoto.hidden=true;
-      message(ui.PhotoStatus,'Choose a JPG, PNG or WebP image no larger than 2.5 MB.',true);onEdit();return;
+      message(ui.PhotoStatus,'Choose a JPG, PNG, WebP, HEIC or HEIF image no larger than 2.5 MB.',true);onEdit();return;
     }
-    photoPending=true;message(ui.PhotoStatus,'Preparing your photo…');update();
-    const url=URL.createObjectURL(file);
+    photoPending=true;message(ui.PhotoStatus,heic?'Preparing your iPhone photo…':'Preparing your photo…');update();
+    const urls=[];
+    function readBlob(blob){
+      const url=URL.createObjectURL(blob);urls.push(url);
+      return loadImage(url);
+    }
     try{
-      const img=await loadImage(url);
+      let img;
+      try{img=await readBlob(file);}
+      catch(error){
+        if(!heic)throw error;
+        if(token!==photoVersion)return;
+        message(ui.PhotoStatus,'Converting HEIC photo…');
+        const converter=await loadHeicConverter();
+        if(token!==photoVersion)return;
+        const jpeg=await convertHeic(converter,file);
+        if(token!==photoVersion)return;
+        if(!(jpeg instanceof Blob)||!jpeg.size)throw new Error('HEIC converter returned no image.');
+        img=await readBlob(jpeg);
+      }
       if(token!==photoVersion)return;
       // Keep a downscaled, orientation-correct offscreen image. Source bytes
-      // and EXIF information are never uploaded or embedded in the keepsake.
+      // and EXIF information are never uploaded or embedded in the PDF.
       const scale=Math.min(1,1800/Math.max(img.naturalWidth,img.naturalHeight));
       const clean=document.createElement('canvas');
       clean.width=Math.max(1,Math.round(img.naturalWidth*scale));
@@ -325,9 +370,9 @@
       personalPhoto=resized;ui.ResetPhoto.hidden=false;message(ui.PhotoStatus,'Personal photo selected.');
     }catch(err){
       if(token!==photoVersion)return;
-      personalPhoto=null;ui.Photo.value='';ui.ResetPhoto.hidden=true;message(ui.PhotoStatus,'Unable to read that image. Try another JPG, PNG or WebP.',true);
+      personalPhoto=null;ui.Photo.value='';ui.ResetPhoto.hidden=true;console.error('Photo processing failed:',err);message(ui.PhotoStatus,heic?'Unable to convert that HEIC/HEIF photo. Try another photo or a JPG version.':'Unable to read that image. Try another JPG, PNG, WebP, HEIC or HEIF.',true);
     }finally{
-      URL.revokeObjectURL(url);
+      for(const url of urls)URL.revokeObjectURL(url);
       if(token===photoVersion){photoPending=false;onEdit();}
     }
   });
@@ -370,7 +415,7 @@
     const chosen=selection();
     if(busy||photoPending||(defaultLoading&&!personalPhoto)||!chosen.ok)return;
     calendarClose(false);busy=true;ui.Fields.disabled=true;ui.Close.disabled=true;update();
-    message(ui.Progress,'Preparing your keepsake…');
+    message(ui.Progress,'Preparing your PDF…');
     try{
       const [{PDFDocument},cover]=await Promise.all([loadLibrary(),coverBlob()]);
       const pdf=await PDFDocument.create();
@@ -387,16 +432,16 @@
           const pages=await pdf.copyPages(source,source.getPageIndices());
           for(const page of pages)pdf.addPage(page);
         }catch(err){
-          console.error('Keepsake PDF failed:',item.date,err);
+          console.error('Stay PDF failed:',item.date,err);
           throw new Error('Could not include the sheet for '+formatDate(item.date)+'. Please try again. No incomplete PDF was downloaded.');
         }
       }
       message(ui.Progress,'Finalizing your PDF…');
       const bytes=await pdf.save();
-      saveDownload(bytes,'Woodloch-Keepsake-'+chosen.a+(chosen.a===chosen.b?'':'-to-'+chosen.b)+'.pdf');
+      saveDownload(bytes,'Woodloch-Stay-'+chosen.a+(chosen.a===chosen.b?'':'-to-'+chosen.b)+'.pdf');
       message(ui.Progress,'Your PDF is ready. If prompted, save it to your device.');
     }catch(err){
-      console.error(err);message(ui.Progress,err?.message||'Unable to create your keepsake. Please try again.',true);
+      console.error(err);message(ui.Progress,err?.message||'Unable to create your PDF. Please try again.',true);
     }finally{
       busy=false;ui.Fields.disabled=false;ui.Close.disabled=false;update();
     }
