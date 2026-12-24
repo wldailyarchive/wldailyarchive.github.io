@@ -6,7 +6,7 @@
   if (Object.values(ui).some(el => !el)) return;
   const ctx = ui.Canvas.getContext('2d');
   if (!ctx || typeof ui.Dialog.showModal !== 'function') return;
-  const DAY = 86400000, MAX_DAYS = 10, MAX_PHOTO_BYTES = 2500000;
+  const DAY = 86400000, MAX_DAYS = 10, MAX_PHOTO_BYTES = 10000000;
   const DEFAULT_TITLE = 'Our Woodloch Stay';
   const dates = new Map();
   const formatDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
@@ -335,7 +335,11 @@
     const standard=/^image\/(jpeg|png|webp)$/i.test(file.type)||((!file.type||file.type==='application/octet-stream')&&/\.(jpe?g|png|webp)$/i.test(file.name));
     if(file.size>MAX_PHOTO_BYTES||!(heic||standard)){
       ui.Photo.value='';personalPhoto=null;photoPending=false;ui.ResetPhoto.hidden=true;
-      message(ui.PhotoStatus,'Choose a JPG, PNG, WebP, HEIC or HEIF image no larger than 2.5 MB.',true);onEdit();return;
+      const sizeMB=Math.ceil(file.size/10000)/100;
+      const error=file.size>MAX_PHOTO_BYTES
+        ? 'Selected photo is '+sizeMB.toLocaleString('en-US',{maximumFractionDigits:2})+' MB. Maximum size is 10 MB.'
+        : 'Unsupported photo format. Choose a JPG, PNG, WebP, HEIC or HEIF image.';
+      message(ui.PhotoStatus,error,true);onEdit();return;
     }
     photoPending=true;message(ui.PhotoStatus,heic?'Preparing your iPhone photo…':'Preparing your photo…');update();
     const urls=[];
