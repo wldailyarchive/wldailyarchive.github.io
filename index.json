@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-26",
+    "path": "PDFs/2026/12/activitysheet-2026-12-26.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "THE COUNTRY STORE IS OPEN!",
+        "SHOOTING BARN IS OPEN!",
+        "BUMPER CAR COMPLEX!",
+        "KIDS CLUB JEWELERY MAKING",
+        "21 BUCKETS CONTEST"
+      ],
+      "Afternoon Activities": [
+        "5 OF A KIND TRIVIA",
+        "FLING BALL CONTEST",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "BEAN BAG TOSS CONTESTS",
+        "VIPER GO CARTS ARE OPEN!"
+      ],
+      "Late Afternoon Activities": [
+        "FLYBALL CONTEST",
+        "JACKPOT BINGO GAMES",
+        "BASEBALL DARTS CONTEST",
+        "KIDS CLUB SCAVENGER HUNT",
+        "NORTH LODGE HAPPY HOUR",
+        "“CHANNEL SURFING TRIVIA” CONTEST"
+      ],
+      "Evening Activities": [
+        "ROASTING MARSHMALLOWS",
+        "THE AMAZING CIRCUS ACT OF BRYSON LANG",
+        "OUR TRADITIONAL HORSERACING GAMES WITH SCOOTER!",
+        "NORTH LODGE FOR THE AMAZING MAGICAL TALENTS OF “JOHN GRAHAM!”",
+        "TOON TIME TRIVIA",
+        "INDOOR FOREST PLAYGROUND",
+        "BUMPER CAR COMPLEX"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "Treasure Hunts"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-25",
     "available": false
   },
