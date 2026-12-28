@@ -1,5 +1,71 @@
 [
   {
+    "date": "2026-12-28",
+    "path": "PDFs/2026/12/activitysheet-2026-12-28.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "GENERATION GAP TRIVIA",
+        "HOLIDAY BAKING WARS",
+        "BULLSEYE BOCCE CONTEST",
+        "KNOCKOUT BASKETBALL CONTEST",
+        "MARIO KART TOURNAMENT",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "BAKERY TOURS",
+        "GOOGLE GAME TRIVIA"
+      ],
+      "Afternoon Activities": [
+        "THE FLOOR TRIVIA",
+        "MINUTE TO WIN IT GAMES",
+        "PADDLE SMASH CONTEST",
+        "PUTT-SKEE CONTEST",
+        "PAINT & SIP",
+        "KIDS CLUB JEWELERY MAKING"
+      ],
+      "Late Afternoon Activities": [
+        "HOLIDAY THAT’S ENTERTAINMENT TRIVIA CONTEST",
+        "ARE YOU SMARTER THAN A 5TH GRADER?",
+        "ALL-STAR QB CONTEST",
+        "KIDS CLUB PAINTING",
+        "BOUNCE BOWLING CONTEST",
+        "NORTH LODGE HAPPY HOUR",
+        "PROFESSIONAL FAMILY PHOTOS",
+        "OUR “JUKEBOX HERO” TRIVIA GAME!"
+      ],
+      "Evening Activities": [
+        "WOODLOCH’S PRODUCTION OF THE 2027 THEME SHOW: “GAME CHANGERS” ALTERING MUSICS TRAJECTORY",
+        "COMEDY OF “CHRIS ROACH!”",
+        "BUMPER CAR COMPLEX IS OPEN!",
+        "THE AMAZING MAGIC ACT OF “STEPHEN CHRISTOPHER”",
+        "JACKPOT BINGO GAMES",
+        "INDOOR FOREST PLAYGROUND",
+        "INDOOR POOL & SPLASH ZONE"
+      ],
+      "Amenities Included In Your Stay": [
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Bean Bag Golf Course",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Treasure Hunts",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-27",
     "path": "PDFs/2026/12/activitysheet-2026-12-27.pdf",
     "available": true,
