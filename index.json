@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-29",
+    "path": "PDFs/2026/12/activitysheet-2026-12-29.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "WHAT’S COOKING TRIVIA",
+        "BASEBALL DARTS CONTESTS",
+        "FLING BALL CONTESTS",
+        "BOOMERS SOCCER CONTESTS",
+        "RANKER TRIVIA"
+      ],
+      "Afternoon Activities": [
+        "CASH CAB TRIVIA",
+        "HOT SPOTS SOCCER CONTESTS",
+        "FLYBALL CONTESTS",
+        "BOOMERS BINGO",
+        "OPEN TRAPSHOOT"
+      ],
+      "Late Afternoon Activities": [
+        "JACKPOT BINGO GAMES",
+        "BY THE NUMBERS TRIVIA",
+        "BEAN BAG TOSS CONTEST",
+        "CONNECT-4 BASKETBALL CONTEST",
+        "BOOMERS FUN WITH CLAY",
+        "NORTH LODGE HAPPY HOUR",
+        "“CHANNEL SURFING” TRIVIA CONTEST!"
+      ],
+      "Evening Activities": [
+        "MARSHMALLOW ROASTING AT THE NORTH LODGE FIRE PIT!",
+        "WOODLOCH’S TRADITIONAL HORSERACING GAMES WITH SCOOTER!",
+        "BUMPER CAR COMPLEX IS OPEN!",
+        "NORTH LODGE FOR THE MAGICAL TALENTS OF “JOHN GRAHAM!”",
+        "MARKETING MANIA TRIVIA",
+        "“SILENT DJ DANCE PARTY!”",
+        "INDOOR POOL & SPLASH ZONE",
+        "INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Bean Bag Golf Course",
+        "Treasure Hunts",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-28",
     "path": "PDFs/2026/12/activitysheet-2026-12-28.pdf",
     "available": true,
