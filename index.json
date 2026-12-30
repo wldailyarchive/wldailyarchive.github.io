@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-30",
+    "path": "PDFs/2026/12/activitysheet-2026-12-30.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "HOLIDAY BAKING WARS",
+        "CONFIRM YOUR NEW YEAR’S EVE PARTY IN THE MAIN LOBBY TODAY!",
+        "PUTT-SKEE CONTEST",
+        "TARGET SOCCER CONTEST",
+        "WOODLOCH’S DUDE PERFECT GAMES",
+        "SURVEY SAYS TRIVIA",
+        "KIDS CLUB SCAVENGER HUNT",
+        "WOODLOCH “JEOPARDY!”",
+        "KIDS CLUB PAINTING"
+      ],
+      "Afternoon Activities": [
+        "THE KIDS CLUB ROOM IS OPEN",
+        "PETTING ZOO & PONY RIDES",
+        "HOLIDAY MINUTE TO WIN IT GAMES",
+        "HOT SPOTS BASKETBALL CONTESTS",
+        "BOUNCE BOWLING CONTESTS",
+        "THE FLOOR TRIVIA",
+        "PAINT & SIP"
+      ],
+      "Late Afternoon Activities": [
+        "TRAPSHOOT CONTEST",
+        "ARE YOU SMARTER THAN A 5TH GRADER?",
+        "MARIO KART TOURNAMENT",
+        "BOOMER’S BASKETBALL",
+        "TIC TAC THROW CONTEST",
+        "THAT’S ENTERTAINMENT TRIVIA CONTEST",
+        "NORTH LODGE HAPPY HOUR",
+        "“GRAB THE MIC” TRIVIA CONTEST!"
+      ],
+      "Evening Activities": [
+        "WOODLOCH’S PRODUCTION OF THE 2027 THEME SHOW: “GAME CHANGERS!” ALTERING MUSIC’S TRAJECTORY.",
+        "COMEDY OF “JOHN FISCH!”",
+        "PROFESSIONAL FAMILY PHOTOS",
+        "JACKPOT BINGO GAMES",
+        "INDOOR FOREST PLAYGROUND",
+        "INDOOR POOL & SPLASH ZONE"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Bean Bag Golf Course",
+        "Treasure Hunts",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-29",
     "path": "PDFs/2026/12/activitysheet-2026-12-29.pdf",
     "available": true,
