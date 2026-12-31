@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-31",
+    "path": "PDFs/2026/12/activitysheet-2026-12-31.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "WHAT’S COOKING TRIVIA",
+        "CONFIRM YOUR NEW YEAR’S EVE PARTY RESERVATION IN THE MAIN LOBBY!",
+        "CONNECT-4 BASKETBALL CONTESTS",
+        "BULLSEYE BOCCE CONTESTS",
+        "FAMILY OLYMPIC GAMES",
+        "OPEN TRAPSHOOT",
+        "BOOMERS SOCCER CONTESTS",
+        "ONCE UPON A TRIVIA GAME",
+        "SUPERBOWL BOX POOL AVAILABLE IN THE MAIN DINING ROOM"
+      ],
+      "Afternoon Activities": [
+        "JACKPOT BINGO GAMES!",
+        "FLING BALL CONTESTS",
+        "GREATEST AVERAGE WOODLOCH GUEST TRIVIA",
+        "SCAVENGER HUNT",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "PAINT & SIP"
+      ],
+      "Late Afternoon Activities": [
+        "NAME THAT TUNE",
+        "SKEE-BALL SOCCER CONTEST",
+        "ULTIMATE BAG-O CONTEST",
+        "BOOMER’S NEW YEAR’S EVE BASH!",
+        "USHER IN THE NEW YEAR WITH OUR 2027 FIREWORKS DISPLAY OVER THE LAKE!!!"
+      ],
+      "Evening Activities": [
+        "WOODLOCH’S GALA NEW YEAR’S EVE PARTY IN THE HERITAGE CLUB WITH THE GREAT PARTY BAND “NOWHERE SLOW”",
+        "NEW YEAR’S EVE FAMILY PARTY IN THE NORTH LODGE WITH DANCING, GAMES, AND YOUR SOCIAL STAFF HOSTS",
+        "ALL ATTENDING PARTIES ARE WELCOME TO JOIN US FOR THE FIRST BUFFET OF 2027 SERVED",
+        "INDOOR FOREST PLAYGROUND",
+        "INDOOR POOL & SPLASH ZONE"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "Treasure Hunts",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-30",
     "path": "PDFs/2026/12/activitysheet-2026-12-30.pdf",
     "available": true,
