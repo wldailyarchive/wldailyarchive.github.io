@@ -1,5 +1,75 @@
 [
   {
+    "date": "2027-01-01",
+    "path": "PDFs/2027/01/activitysheet-2027-01-01.pdf",
+    "available": true,
+    "limited_activities": false,
+    "activities": {
+      "Morning Activities": [
+        "WOODLOCH GOES TO THE MOVIES TRIVIA",
+        "FESTIVAL OF LIGHTS SIGN-UPS",
+        "BOUNCE BOWLING CONTEST",
+        "KNOCKOUT BASKETBALL CONTEST",
+        "HORSE DRAWN WAGON RIDES",
+        "THE KIDS CLUB ROOM IS OPEN",
+        "GOOGLE GAME TRIVIA"
+      ],
+      "Afternoon Activities": [
+        "HORSE DRAWN WAGON RIDES",
+        "CASH CAB TRIVIA",
+        "PADDLE SMASH CONTEST",
+        "WOODLOCH’S TRADITIONAL HORSERACING GAMES WITH SCOOTER!",
+        "BOOMER’S BEAN BAG TOSS",
+        "BOCCER CONTEST",
+        "TRADITIONAL YULE LOG HUNT"
+      ],
+      "Late Afternoon Activities": [
+        "RANKER TRIVIA",
+        "BOOMERS BINGO",
+        "SO YOU THINK YOU KNOW MUSIC",
+        "PUTT-SKEE CONTEST",
+        "BASEBALL DARTS CONTEST",
+        "JOIN US FOR OUR FESTIVAL OF LIGHTS TOUR",
+        "VOICEMAILS ARE NOT ACCEPTED!",
+        "NORTH LODGE HAPPY HOUR",
+        "“JUKEBOX HERO!” CONTEST"
+      ],
+      "Evening Activities": [
+        "ROASTING MARSHMALLOWS",
+        "“RIDICULOUS NICHOLAS”",
+        "KARAOKE PARTY WITH “DJ UNICORN”!",
+        "JACKPOT BINGO GAMES",
+        "YOU BE THE JUDGE",
+        "INDOOR POOL AND SPORTS COMPLEX",
+        "THE INDOOR FOREST PLAYGROUND"
+      ],
+      "Amenities Included In Your Stay": [
+        "Viper Go Carts",
+        "Indoor Forest Playground",
+        "Indoor Pool & Splash Zone",
+        "Adventure Playground",
+        "Bean Bag Golf Course",
+        "Jr. Go Carts",
+        "Bumper Car Complex",
+        "Pickleball & Tennis Courts",
+        "9-Hole Disc Golf Course",
+        "EZ-Glide Synthetic Skate Rink",
+        "Archery Range",
+        "Arts & Crafts Room",
+        "Bocce Courts, Mini Golf, & Playground At The Lake",
+        "Treasure Hunts"
+      ],
+      "Recreational Add-Ons": [
+        "Game Rooms",
+        "Trapshoot Range",
+        "Shooting Barn & Paintball Range",
+        "Woodloch Escape Rooms",
+        "ATLANTIS AWAKENS",
+        "WOODLOCH & THE CHOCOLATE FACTORY"
+      ]
+    }
+  },
+  {
     "date": "2026-12-31",
     "path": "PDFs/2026/12/activitysheet-2026-12-31.pdf",
     "available": true,
